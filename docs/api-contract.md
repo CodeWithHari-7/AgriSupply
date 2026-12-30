@@ -1,7 +1,7 @@
 # AgriSupply API Contract
 
 **Status:** Finalized for frontend/backend implementation  
-**Base URL (local development):** `http://localhost:8080`  
+**Base URL (local development):** `http://localhost:8081`  
 **API prefix:** `/api`  
 **Content type:** `application/json` for request and response bodies
 
@@ -444,6 +444,7 @@ All values are non-negative integers. The numbers above are illustrative example
 | Approve request | PUT | `/api/requests/{id}/approve` |
 | Reject request | PUT | `/api/requests/{id}/reject` |
 | Dashboard summary | GET | `/api/dashboard/summary` |
+| Health check | GET | `/api/health` |
 
 ## 7. Implementation responsibilities and integration notes
 
@@ -451,7 +452,7 @@ All values are non-negative integers. The numbers above are illustrative example
 - **Frontend developer:** Use the exact endpoint paths and JSON field names in this contract. Use the shared response envelope to display success and error messages.
 - **Team leader/integration:** Keep this document as the source of truth and coordinate any approved changes before merging.
 
-The local base URL is `http://localhost:8080` for development. The frontend should keep the API base URL in one configurable location. When deployed behind the project's Nginx reverse proxy, the frontend should call relative paths such as `/api/farmers`.
+The local base URL is `http://localhost:8081` for development. The frontend should keep the API base URL in one configurable location. When deployed behind the project's Nginx reverse proxy, the frontend should call relative paths such as `/api/farmers`.
 
 CORS, if needed for a separately hosted local frontend, must allow the actual frontend origin used by the team. Do not assume a port without checking the frontend run configuration.
 

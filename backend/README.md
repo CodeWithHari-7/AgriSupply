@@ -19,8 +19,8 @@ Set credentials using environment variables, or edit `src/main/resources/applica
 - `DB_URL` (default: `jdbc:mysql://localhost:3306/agrisupply_db?createDatabaseIfNotExist=true`)
 - `DB_USERNAME` (default: `root`)
 - `DB_PASSWORD` (default: empty)
-- `SERVER_PORT` (default: `8080`)
-- `FRONTEND_ORIGIN` (default: `http://localhost:5173`)
+- `SERVER_PORT` (default: `8081`)
+- `FRONTEND_ORIGIN` (default: `http://localhost:8000`)
 
 Do not commit real passwords.
 
@@ -31,7 +31,7 @@ From the `backend` directory:
 mvn clean spring-boot:run
 ```
 
-Base URL: `http://localhost:8080`
+Base URL: `http://localhost:8081`
 
 ## Implemented API endpoints
 
