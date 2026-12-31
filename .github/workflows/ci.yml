@@ -15,6 +15,6 @@ jobs:
           cache: maven
       - name: Run backend tests
         working-directory: backend
-        run: ./mvnw -B test
+        run: chmod +x mvnw && ./mvnw -B test
       - name: Check frontend JavaScript syntax
         run: for f in frontend/js/*.js; do node --check "$f"; done
